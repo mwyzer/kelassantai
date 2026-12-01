@@ -1,4 +1,5 @@
 from flask import Flask, jsonify
+from flasgger import Swagger              # ← tambah import ini
 
 from .config import DevelopmentConfig
 from .errors import register_error_handlers
@@ -13,6 +14,7 @@ def create_app(config_class=DevelopmentConfig):
     db.init_app(app)
     app.register_blueprint(notes_bp)
     register_error_handlers(app)
+    Swagger(app)
 
     @app.route("/")
     def beranda():
