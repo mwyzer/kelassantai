@@ -1,0 +1,28 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.env
+instance/
+*.db
+
+.pytest_cache/
+.coverage
+```
+
+Tujuannya agar file sensitif, database lokal, dan file sementara tidak masuk repository Git.
+
+### L. `requirements.txt` — Daftar Dependency
+
+Isi:
+
+<CodeBlock language="text" editable>
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-Cors
+python-dotenv
+Werkzeug
+gunicorn
