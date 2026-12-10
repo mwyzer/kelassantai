@@ -1,4 +1,6 @@
-flask
-flask-cors
-openai
-python-dotenv
+# Daftar library yang dibutuhkan. Pasang semua sekaligus:
+#   pip install -r requirements.txt
+flask           # web framework untuk membuat API
+flask-cors      # mengizinkan frontend dari domain lain memanggil API
+openai          # SDK untuk memanggil LLM (Gemini/DeepSeek kompatibel)
+python-dotenv   # membaca rahasia dari file .env
