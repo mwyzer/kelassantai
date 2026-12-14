@@ -28,16 +28,16 @@ from openai import OpenAI
 load_dotenv()
 
 # ------------------------------------------------------------
-# MEMBUAT CLIENT DEEPSEEK
+# MEMBUAT CLIENT OPENAI
 # ------------------------------------------------------------
-# base_url diarahkan ke server DeepSeek. api_key diambil dari .env
+# base_url diarahkan ke server OpenAI. api_key diambil dari .env
 # (ingat Pertemuan 7: rahasia JANGAN ditulis di kode!).
 client = OpenAI(
-    api_key=os.getenv("GEMINI_API_KEY"),
-    base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+    api_key=os.getenv("OPEN_AI_API_KEY"),
+    base_url="https://api.openai.com/v1",
 )
 
-MODEL = "gemini-2.5-flash"   # model Gemini (cek nama terbaru di aistudio.google.com)
+MODEL = "gpt-4o-mini"   # model OpenAI (cek daftar model di platform.openai.com)
 
 
 # ------------------------------------------------------------
