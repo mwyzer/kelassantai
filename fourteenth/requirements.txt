@@ -1,0 +1,7 @@
+flask
+openai
+python-dotenv
+# Opsional (disarankan untuk vector DB embedding & baca PDF):
+# chromadb
+# tokenizers<1.0.0
+# pypdf
