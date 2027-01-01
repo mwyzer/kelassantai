@@ -1,0 +1,9 @@
+flask
+flask-cors
+flask-sqlalchemy
+flask-jwt-extended
+openai
+python-dotenv
+# Opsional (disarankan untuk vector DB ChromaDB):
+# chromadb
+# tokenizers<1.0.0
